@@ -1,0 +1,24 @@
+{
+  "configurations": [
+    {
+      "type": "swift",
+      "request": "launch",
+      "args": [],
+      "cwd": "${workspaceFolder:todo}",
+      "name": "Debug todo",
+      "target": "todo",
+      "configuration": "debug",
+      "preLaunchTask": "swift: Build Debug todo"
+    },
+    {
+      "type": "swift",
+      "request": "launch",
+      "args": [],
+      "cwd": "${workspaceFolder:todo}",
+      "name": "Release todo",
+      "target": "todo",
+      "configuration": "release",
+      "preLaunchTask": "swift: Build Release todo"
+    }
+  ]
+}

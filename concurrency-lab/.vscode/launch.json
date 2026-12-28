@@ -1,0 +1,24 @@
+{
+  "configurations": [
+    {
+      "type": "swift",
+      "request": "launch",
+      "args": [],
+      "cwd": "${workspaceFolder:concurrency-lab}",
+      "name": "Debug concurrency_lab",
+      "target": "concurrency_lab",
+      "configuration": "debug",
+      "preLaunchTask": "swift: Build Debug concurrency_lab"
+    },
+    {
+      "type": "swift",
+      "request": "launch",
+      "args": [],
+      "cwd": "${workspaceFolder:concurrency-lab}",
+      "name": "Release concurrency_lab",
+      "target": "concurrency_lab",
+      "configuration": "release",
+      "preLaunchTask": "swift: Build Release concurrency_lab"
+    }
+  ]
+}
